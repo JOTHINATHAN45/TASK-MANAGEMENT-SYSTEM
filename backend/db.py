@@ -160,4 +160,6 @@ class JSONDatabase:
             return comment
 
 # Global single instance of the database
-db = JSONDatabase()
+base_dir = os.path.dirname(os.path.abspath(__file__))
+db_path = os.path.join(base_dir, "data", "db.json")
+db = JSONDatabase(filepath=db_path)

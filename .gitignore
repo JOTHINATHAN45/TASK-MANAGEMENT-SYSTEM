@@ -20,6 +20,7 @@ env/
 
 # Local Database (prevent pushing local records to GitHub)
 backend/data/db.json
+data/
 
 # IDE and System files
 .idea/
