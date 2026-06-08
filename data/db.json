@@ -1,0 +1,56 @@
+{
+    "users": [
+        {
+            "username": "testuser_1780929196",
+            "password_hash": "scrypt:32768:8:1$QVngN7Yq8JcsK2oY$55a578e3cbc2ff19903232321d75fb705f31a1dd40d70ce2cb7124a3552380b660b261d3c74294c8810f946670ab73ea01d97581c17db9e3ff72c8928d8a92af",
+            "full_name": "Test User",
+            "created_at": "2026-06-08T14:33:16.657313"
+        },
+        {
+            "username": "developer",
+            "password_hash": "scrypt:32768:8:1$g5uodT5DPbec3Ytm$1fb31e0ca0f85c900d0b40432f77d53e6c23a4c13da6ba0e373d2a3fd1ec1cc331fc50c5f5f09abdf65f6a124b91da04ac16d3cef369e0391f6452768ece2b29",
+            "full_name": "Lead Developer",
+            "created_at": "2026-06-08T14:35:57.173128"
+        },
+        {
+            "username": "joe",
+            "password_hash": "scrypt:32768:8:1$HEhaQfM2f3yDBUgk$d7999c8984a7f028ac6c8257724cf1528db35c86030d212d8ae68f70f1d959775233fa8495199aec12cb36b284d60dd2b9395d20ec3a48a843e3b81e7dce7396",
+            "full_name": "joe",
+            "created_at": "2026-06-08T15:23:53.769795"
+        }
+    ],
+    "tasks": [
+        {
+            "id": "9172565c-64e5-497b-aca7-f88bd841c5cf",
+            "title": "Complete VeloTask Deliverables",
+            "description": "Refine the analytics SVG graphs and ensure websocket sync matches",
+            "status": "inprogress",
+            "priority": "high",
+            "due_date": "2026-06-08",
+            "tags": [
+                "Feature",
+                "Milestone"
+            ],
+            "subtasks": [
+                {
+                    "id": "ff76bxt",
+                    "text": "Compile build artifacts",
+                    "completed": false
+                }
+            ],
+            "created_by": "developer",
+            "created_at": "2026-06-08T14:36:27.674217",
+            "updated_at": "2026-06-08T14:39:11.616122",
+            "assignee": "Lead Developer"
+        }
+    ],
+    "comments": [
+        {
+            "id": "f465a4c8-a63e-439f-adb5-d1eabf51b70c",
+            "task_id": "9172565c-64e5-497b-aca7-f88bd841c5cf",
+            "username": "developer",
+            "text": "Ready for validation",
+            "created_at": "2026-06-08T14:39:23.648796"
+        }
+    ]
+}
