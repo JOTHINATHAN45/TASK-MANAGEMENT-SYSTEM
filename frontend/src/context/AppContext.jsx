@@ -7,7 +7,7 @@ const WS_URL = "ws://localhost:5000/ws";
 
 export const AppProvider = ({ children }) => {
   const [user, setUser] = useState(() => {
-    const saved = localStorage.getItem("velotask_user");
+    const saved = localStorage.getItem("tasknexus_user");
     return saved ? JSON.parse(saved) : null;
   });
   
@@ -84,7 +84,7 @@ export const AppProvider = ({ children }) => {
     setWs(socket);
 
     socket.onopen = () => {
-      console.log("WebSocket connected to VeloTask server.");
+      console.log("WebSocket connected to TaskNexus server.");
     };
 
     socket.onmessage = (event) => {
@@ -163,7 +163,7 @@ export const AppProvider = ({ children }) => {
       const data = await res.json();
       if (res.ok) {
         const loggedUser = { username: data.user.username, full_name: data.user.full_name, token: data.token };
-        localStorage.setItem("velotask_user", JSON.stringify(loggedUser));
+        localStorage.setItem("tasknexus_user", JSON.stringify(loggedUser));
         setUser(loggedUser);
         addToast(`Welcome back, ${loggedUser.full_name}!`, "success");
         return { success: true };
@@ -185,9 +185,9 @@ export const AppProvider = ({ children }) => {
       const data = await res.json();
       if (res.ok) {
         const loggedUser = { username: data.user.username, full_name: data.user.full_name, token: data.token };
-        localStorage.setItem("velotask_user", JSON.stringify(loggedUser));
+        localStorage.setItem("tasknexus_user", JSON.stringify(loggedUser));
         setUser(loggedUser);
-        addToast(`Welcome to VeloTask, ${loggedUser.full_name}!`, "success");
+        addToast(`Welcome to TaskNexus, ${loggedUser.full_name}!`, "success");
         return { success: true };
       } else {
         return { success: false, message: data.message || "Registration failed" };
@@ -198,7 +198,7 @@ export const AppProvider = ({ children }) => {
   };
 
   const logout = () => {
-    localStorage.removeItem("velotask_user");
+    localStorage.removeItem("tasknexus_user");
     setUser(null);
     addToast("Logged out successfully", "info");
   };

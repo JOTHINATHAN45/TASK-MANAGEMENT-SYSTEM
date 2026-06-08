@@ -54,8 +54,8 @@ export const Auth = () => {
       <div className="auth-card glass-panel">
         <div className="auth-header">
           <div className="logo-container">
-            <div className="logo-icon">VT</div>
-            <div className="logo-text">VeloTask</div>
+            <div className="logo-icon">TN</div>
+            <div className="logo-text">TaskNexus</div>
           </div>
           <h2>{isLogin ? "Welcome Back" : "Create Account"}</h2>
           <p>

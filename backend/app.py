@@ -1,6 +1,7 @@
 import json
 from flask import Flask, jsonify, request
 from flask_cors import CORS
+# pyrefly: ignore [missing-import]
 from flask_sock import Sock
 from werkzeug.security import generate_password_hash, check_password_hash
 
@@ -46,6 +47,10 @@ def handle_ws(ws):
         pass
     finally:
         connected_clients.discard(ws)
+
+@app.route("/", methods=["GET"])
+def index():
+    return jsonify({"status": "running", "message": "TaskNexus Backend API is running successfully!"})
 
 # --- AUTHENTICATION ROUTES ---
 

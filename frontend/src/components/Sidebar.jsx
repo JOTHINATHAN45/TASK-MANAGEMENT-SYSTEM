@@ -20,8 +20,8 @@ export const Sidebar = () => {
   return (
     <aside className="sidebar">
       <div className="sidebar-logo">
-        <div className="logo-icon">VT</div>
-        <div className="logo-text">VeloTask</div>
+        <div className="logo-icon">TN</div>
+        <div className="logo-text">TaskNexus</div>
       </div>
 
       <nav className="sidebar-nav">
