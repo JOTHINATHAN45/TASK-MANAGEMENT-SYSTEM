@@ -1,3 +1,4 @@
+# pyrefly: ignore [missing-import]
 import jwt
 import datetime
 from functools import wraps
